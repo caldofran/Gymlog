@@ -1,0 +1,2 @@
+// Cada desarrollador puede seleccionar su equipo sin modificar el proyecto.
+#include? "Local.xcconfig"
